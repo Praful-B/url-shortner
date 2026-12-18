@@ -5,6 +5,5 @@ const Url = new mongoose.Schema({
     longUrl: {type: String, required : true},
 }, {timestamps : true});
 
-export default () => {
-    return mongoose.model("url", Url);
-}
+
+export default mongoose.model("Url", Url);

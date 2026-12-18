@@ -11,6 +11,7 @@ import express, {type Express, type Request, type Response} from "express";
 const router = express.Router();
 
 router.post('/', (req: Request, res : Response) => {
+    // Create a short url
 
 });
 router.get('/:shortcode', (req: Request, res : Response) => {
